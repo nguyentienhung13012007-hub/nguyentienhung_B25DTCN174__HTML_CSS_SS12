@@ -1,0 +1,128 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f5f7fb;
+}
+
+
+.card-wrapper {
+    display: flex;
+    justify-content: center;
+    padding: 40px 16px;
+}
+
+
+.course-card {
+    width: 320px;
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+
+.card-image {
+    height: 160px;
+    background: linear-gradient(135deg, #6a7cff, #7c5cc4);
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.icon {
+    font-size: 48px;
+    color: #fff;
+}
+
+.badge {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    background: rgba(255,255,255,0.2);
+    color: #fff;
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 12px;
+}
+
+
+.card-content {
+    padding: 16px;
+}
+
+.tag {
+    font-size: 12px;
+    color: #5b7cff;
+    background: #eef1ff;
+    padding: 4px 8px;
+    border-radius: 8px;
+}
+
+.title-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 10px 0;
+}
+
+.title-row h3 {
+    font-size: 16px;
+}
+
+.rating {
+    font-size: 14px;
+}
+
+.desc {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 12px;
+}
+
+.info {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    color: #777;
+    margin-bottom: 14px;
+}
+
+.price-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.price {
+    font-size: 18px;
+    font-weight: bold;
+    color: #4f6cff;
+}
+
+button {
+    background: #2f7cff;
+    color: #fff;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+
+@media (max-width: 480px) {
+    .course-card {
+        width: 100%;
+    }
+}
+/* 📱 Tablet */
+@media (max-width: 1024px) {
+    .course-list {
+        justify-content: center;
+    }
+}

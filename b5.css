@@ -1,0 +1,88 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: sans-serif;
+  background-color: #f9fafb;
+}
+
+.faq {
+  max-width: 900px;
+  margin: 60px auto;
+  padding: 0 16px;
+  text-align: center;
+}
+
+.badge {
+  display: inline-block;
+  padding: 4px 12px;
+  font-size: 12px;
+  color: #6366f1;
+  background-color: #eef2ff;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
+
+.faq h2 {
+  font-size: 32px;
+  margin-bottom: 8px;
+}
+
+.desc {
+  color: #6b7280;
+  margin-bottom: 32px;
+}
+
+.faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  text-align: left;
+}
+
+details {
+  background-color: #fff;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+  padding: 16px;
+}
+
+details[open] summary {
+  background-color: #6366f1;
+  color: #fff;
+  border-radius: 6px;
+  padding: 10px;
+}
+
+summary {
+  cursor: pointer;
+  font-weight: 500;
+  list-style: none;
+}
+
+summary::-webkit-details-marker {
+  display: none;
+}
+
+details p {
+  margin-top: 12px;
+  color: #4b5563;
+  line-height: 1.6;
+}
+
+/* 📱 Mobile */
+@media (max-width: 600px) {
+  .faq h2 {
+    font-size: 24px;
+  }
+}
+
+/* 📲 Tablet */
+@media (min-width: 601px) and (max-width: 900px) {
+  .faq h2 {
+    font-size: 28px;
+  }
+}

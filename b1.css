@@ -1,0 +1,93 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    border: 1px solid rgb(87, 59, 59);
+    width: 70%;
+    height: 100%;
+    text-align: center;
+    margin: 0 auto;
+}
+
+.header {
+
+    display:flex ;
+    background-color: #FFFFFF;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+
+}
+.logo {
+    color: #6366F1;
+    font-family: sans-serif;
+    font-weight: bold;
+
+
+}
+.card {
+    display: flex;
+     gap: 30px;
+
+}
+.list-card {
+    text-decoration: none;
+    color: #03070c;
+    font-weight: bold;
+    
+   
+}
+.button {
+    background-color: #0D6EFD;
+    color: #ffff;
+    border-radius: 5px;
+}
+/* mobile*/
+@media screen and (max-width: 480px){
+.header{
+    flex-wrap: wrap;
+}
+.card {
+   flex-wrap: wrap;
+     gap: 10px;
+
+}
+    }
+
+
+
+
+/* table*/
+@media screen and (max-width: 768px) and (min-width: 481px){
+    .header{
+    flex-wrap: wrap;
+}
+.card {
+   flex-wrap: wrap;
+     gap: 20px;
+
+}
+}
+/* destop small*/
+@media screen and (min-width: 769px) and (max-width: 1279px){
+    .header{
+    flex-wrap: wrap;
+}
+.card {
+   flex-wrap: wrap;
+     gap: 30px;
+
+}
+}
+/* destop
+@media screen and (min-width: 1280px) {
+  .header{
+    flex-wrap: wrap;
+}
+    
+} */
+
